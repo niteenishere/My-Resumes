@@ -6,16 +6,19 @@ Welcome to the central repository for my professional resumes, academic CVs, and
 
 ## 📂 Repository Contents
 
-Here you will find tailored versions of my resume based on the specific domain. Click the links to view or download the latest PDF versions.
+Here you will find tailored versions of my resume based on the specific domain or target organization. Click the links to view or download the latest PDF versions.
 
 | Resume Version | Target Role / Focus | Format | Link |
 | :--- | :--- | :---: | :--- |
-| **Data Analyst** | Data Analysis, Visualization, SQL | PDF | [View PDF](./path/to/file.pdf) |
-| **Data Scientist** | Predictive Modeling, Machine Learning | PDF | [View PDF](./path/to/file.pdf) |
-| **Biostatistician** | Clinical Data, OJT Experience | PDF | [View PDF](./path/to/file.pdf) |
-| **Academic CV** | Research, Academia, Competitions | PDF | [View PDF](./path/to/file.pdf) |
+| **Data Science** | Predictive Modeling, Machine Learning | PDF | [View PDF](./Data%20Science.pdf) |
+| **Analytics Consultant** | Business Analytics, Strategy & Reporting | PDF | [View PDF](./Analytics%20Consultant%20Resume.pdf) |
+| **Research Analyst** | Academic Research, Data Interpretation | PDF | [View PDF](./Research_Analyst.pdf) |
+| **Assistant Professor** | Academia, Teaching, Educational Mentorship | PDF | [View PDF](./Assistant%20Professor.pdf) |
+| **RBI Specialized** | Reserve Bank of India Opportunities | PDF | [View PDF](./CV%20RBI.pdf) |
+| **Comprehensive CV** | Full Academic & Professional History | PDF | [View PDF](./Curriculum%20Vitae.pdf) |
+| **Niteen CV (Standard)** | General Application Resume | PDF | [View PDF](./Niteen_CV.pdf) |
 
-> **Note to self/visitors:** *Make sure to update the `./path/to/file.pdf` links with the actual file paths once uploaded.*
+*(Note: Additional role-specific iterations and formatting variants are available in the root directory of this repository.)*
 
 ---
 
@@ -35,7 +38,7 @@ These documents detail my academic foundation and practical proficiency across t
 * **Technical Stack:** R, Python, SQL, Tableau, Excel, Minitab, SPSS.
 * **Statistical Modeling:** Specialized focus on regularized regression techniques (LASSO, Ridge, Elastic Net) and Recursive Feature Elimination (RFE-Adaptive LASSO, RFE-Elastic Net).
 * **Notable Milestones:** * All India Rank 11 — MoSPI Data Storytelling Contest (2025)
-    * Avishkar-2025 State-Level Research Qualifier
+  * Avishkar-2025 State-Level Research Qualifier
 
 ---
 
@@ -45,6 +48,7 @@ Feel free to reach out to discuss data, statistics, research collaborations, or 
 
 * **Email:** niteenkumarpardeshi@gmail.com
 * **GitHub:** [@niteenishere](https://github.com/niteenishere)
+* **LinkedIn:** [Niteenkumar Pardeshi](https://www.linkedin.com/in/niteenkumar-pardeshi)
 
 <br>
 
