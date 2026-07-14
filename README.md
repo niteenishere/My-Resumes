@@ -43,7 +43,7 @@ These documents detail my academic foundation and practical proficiency across t
 
 Feel free to reach out to discuss data, statistics, research collaborations, or potential opportunities!
 
-* **Email:** [Insert Your Email Here]
+* **Email:** niteenkumarpardeshi@gmail.com
 * **GitHub:** [@niteenishere](https://github.com/niteenishere)
 
 <br>
